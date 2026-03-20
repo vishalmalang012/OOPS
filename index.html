@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="loginBox">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username"><br>
+    <input type="password" id="password" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+</div>
+
+<div class="container" id="examBox" style="display:none;">
+    <h2>Online Exam</h2>
+    <div id="progress"></div>
+    <p id="question"></p>
+    <div id="options"></div>
+    <button onclick="nextQuestion()">Next</button>
+</div>
+
+<div class="container" id="resultBox" style="display:none;">
+    <h2>Result</h2>
+    <p id="score"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
